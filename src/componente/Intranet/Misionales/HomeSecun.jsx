@@ -12,7 +12,9 @@ import MoreHorizIcon from '@mui/icons-material/MoreHoriz';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import FolderOpenIcon from '@mui/icons-material/FolderOpen';
 import { useNavigate } from 'react-router-dom';
+import Buttons from 'react-bootstrap/Button';
 import Narvbar from '../../../Narvbar/Narvbar'
+import '../Homes.css'
 
 const StyledMenu = styled((props) => (
     <Menu
@@ -85,7 +87,9 @@ function ProcesosMi() {
     const enviarListarRiesgo = () => {
         navigate('/Riesgo');
     };
-
+    const enviarHomeSencond = () => {
+        navigate('/Home-secundario');
+    };
 
     return (
         <>
@@ -98,9 +102,13 @@ function ProcesosMi() {
                 </head>
                 <body>
                     <Narvbar />
-                    <h2 style={{ display: 'flex', justifyContent: 'center' }}>Listando las carpetas</h2>
-
-                    <Button
+                    <div className='ButtonDirection'>
+                    <Buttons onClick={enviarHomeSencond} className='me-3 buttonNavigattor' size="small">Menu De Carpetas</Buttons>
+                          
+                            </div>
+                    <h2 className='titleFolders'>Listando las carpetas</h2>
+                <div  className='ButtonOption'>
+                <Button style={{display:'flex', justifyContent:'space-between'}}
                         id="demo-customized-button"
                         aria-controls={open ? 'demo-customized-menu' : undefined}
                         aria-haspopup="true"
@@ -110,7 +118,7 @@ function ProcesosMi() {
                         onClick={handleClick}
                         endIcon={<KeyboardArrowDownIcon />}
                     >
-                        Elige la carpeta
+                         <i class="bi bi-folder-fill"></i> <p style={{marginTop:'19px'}} >Elige la carpeta</p> 
                     </Button>
                     <StyledMenu
                         id="demo-customized-menu"
@@ -147,6 +155,8 @@ function ProcesosMi() {
                         </MenuItem>
                     </StyledMenu>
 
+                </div>
+                  
                 </body>
             </html>
         </>

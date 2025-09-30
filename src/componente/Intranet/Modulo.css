@@ -1,3 +1,4 @@
+
 .modulo-form {
     max-width: 400px; /* Ajusta el ancho máximo del formulario según sea necesario */
     padding: 20px;
@@ -18,3 +19,56 @@
     height: 30px !important; 
     
   }
+  .titleFolders{
+    text-align:center;
+    margin-bottom:50px;
+    padding-top: 30px;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family:serif ;
+    color: white;
+    text-shadow: 2px 2px 1px  black;
+    text-transform: uppercase;
+}
+
+.selectDocument{
+  display: block;
+}
+
+.selectDocument label{
+font-size: 15px;
+font-weight: bolder;
+}
+
+.inputNameFolders label{
+  font-size: 15px;
+  font-weight: bolder; 
+}
+
+.inputDescriptionFolders label{
+  text-align: center;
+  font-size: 15px;
+  font-weight: bolder; 
+}
+
+.FormSearchDocument{
+  display: block;
+  justify-content: center;
+  background-color: rgb(243, 242, 242);
+  border-radius: 24px;
+  margin-bottom: 50px;
+  border: solid 1px;
+  box-shadow: 1px 1px 3px 5px rgb(112, 111, 111);
+}
+
+.buttonNabvar{
+  background-color: #2E8C35;
+  font-size: 17px;
+  padding: 6px 15px; 
+  width: auto; 
+  height: auto; 
+  display: block; 
+  border-radius: 9%;
+  border: groove 1px  white;
+  margin-right: 30px;
+}

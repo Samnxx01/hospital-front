@@ -1,4 +1,24 @@
+
+
+body{
+  height: 100vh;
+ min-height:100%;
+ background-size:cover; 
+ margin:0;
+ padding:0;
+ background-position: center; /* Centra la imagen en el fondo */
+ background-repeat: no-repeat;
+}
+
 .login-form {
+border-radius:8%;
+width: 300px;  
+display: block;
+border:solid 8px #BCBCBC;
+box-shadow:2px 5px 5px 7px ;
+ text-align: center;
+  margin-top: 1px;
+
     max-width: 400px; /* Ajusta el ancho máximo del formulario según sea necesario */
     padding: 20px;
     border: 1px solid #ccc;
@@ -11,6 +31,134 @@
   }
   
   .login-form .form-control {
-    margin-bottom: 15px;
+    margin-bottom: auto;
+  }
+
+  .TitleIntranet{
+    display: block;
+   
   }
   
+  .cardTitleIntranet{
+    padding-top:40px; 
+    display: flex; 
+    justify-content:space-between
+  }
+
+  .cardTitleIntranet img{
+width: 320px;
+  }
+ .TitleIntranet h1{
+  text-align: center;
+   font-size: 55px;
+  font-weight: bolder;
+   color: #FFFFFF;
+   font-family: serif;
+   text-shadow: 2px 3px 3px  black;
+ }
+
+  .TitleIntranet h2{
+   text-shadow: 4px 5px 3px  black;
+   text-align: center;
+   font-size:50px; 
+   font-weight: bolder;
+   color:#F2B705;
+   font-family:cursive;
+  }
+  
+  .ButtonLogin{
+    margin-top:15px;
+    width: 50%;
+  }
+
+ .SectionLinkRegister{
+  margin-top: 14px;
+ }
+  .linkRegister{
+  text-decoration: none;
+  }
+
+  @media(max-width:  1164px ){
+
+  .cardTitleIntranet img{
+    width: 200px;
+      }
+
+      .TitleIntranet h1{
+        text-align: center;
+         font-size: 40px;
+        font-weight: bolder;
+         color: #FFFFFF;
+         font-family: serif;
+         text-shadow: 2px 3px 3px  black;
+       }
+
+       .TitleIntranet h2{
+        text-shadow: 4px 5px 3px  black;
+        text-align: center;
+        font-size:50px; 
+        font-weight: bolder;
+        color:#F2B705;
+        font-family:cursive;
+       }
+       .login-form {
+          margin-top: 40px;
+          }
+  }
+
+  @media(max-width:  914px ){
+
+    .cardTitleIntranet img{
+      width: 160px;
+        }
+  
+        .TitleIntranet h1{
+          text-align: center;
+           font-size: 35px;
+          font-weight: bolder;
+           color: #FFFFFF;
+           font-family: serif;
+           text-shadow: 2px 3px 3px  black;
+         }
+  
+         .TitleIntranet h2{
+          text-shadow: 4px 5px 3px  black;
+          text-align: center;
+          font-size:45px; 
+          font-weight: bolder;
+          color:#F2B705;
+          font-family:cursive;
+         }
+         .login-form {
+            margin-top: 50px;
+            }
+    }
+  
+    @media(max-width:  780px ){
+
+      .cardTitleIntranet img{
+        width: 120px;
+        height: 100px;
+          }
+    
+          .TitleIntranet h1{
+            text-align: center;
+             font-size: 30px;
+            font-weight: bolder;
+             color: #FFFFFF;
+             font-family: serif;
+             text-shadow: 2px 3px 3px  black;
+           }
+    
+           .TitleIntranet h2{
+            text-shadow: 4px 5px 3px  black;
+            text-align: center;
+            font-size:35px; 
+            font-weight: bolder;
+            color:#F2B705;
+            font-family:cursive;
+           }
+           .login-form {
+              margin-top: 50px;
+              }
+      }

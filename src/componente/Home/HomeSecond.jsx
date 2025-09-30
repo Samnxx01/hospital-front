@@ -6,11 +6,12 @@ import ListGroup from 'react-bootstrap/ListGroup'
 import Button from 'react-bootstrap/Button';
 import { useNavigate } from 'react-router-dom';
 import { blue } from '@mui/material/colors';
-
+import img from '../../../public/img/clogo.jpg'
+import './Sencond.css'
 
 export default function HomeSecond() {
 
-    const socket = io('http://localhost:8080');
+    const socket = io('http://10.10.3.117');
     socket.on('connect', () => {
       console.log('conectado')
   
@@ -36,41 +37,54 @@ export default function HomeSecond() {
                     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
                     <title>HOME</title>
                 </head>
+              
+                <body style={{background: 'linear-gradient(to bottom, #F5F086, #9A7503)'}} >
                 <Narvbar />
-                <body style={{ background: 'linear-gradient(to bottom, white, #1FCCDB)', height: "897px" }} >
+                    <h2 className='mainMenu'><label>MENU DE LA CARPETA INTRANET</label></h2>
+                    <div className='contentCard' >
 
-                    <h2 style={{ textAlign: 'center' }} color='  '><label>MENU DE LA CARPETA INTRANET</label></h2>
-                    <div style={{ justifyContent: 'center', textAlign: 'center', display: 'flex', padding: "50px" }} >
-                        <Card variant="top" style={{ width: '300px', justifyItems: 'center', display: 'block', textAlign: 'center', marginRight: "50px" }} >
-                            <Card.Img variant="top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyuBCQ595tXlMd0JqUjrylnv35ssxf8sxydtF5omu-cw&s" />
-                            <h1 className='bi bi-pc-display-horizontal' ></h1>
+                        <a style={{textDecoration:'none'}} onClick={enviarIntranet}>
+
+                        <Card variant="top" className='cardsencond1'>
+                            <Card.Img className='cardImg' variant="top" src={img} />
+                            <div className="custom-divider"></div>
+                            <h1 class="bi bi-folder mt-3" ></h1>
                             <Card.Body>
-                                <Card.Title style={{ marginTop: '40px' }}>CARPETA DE APOYO</Card.Title>
+                                <Card.Title className='cardTitleSecond'>CARPETA DE APOYO</Card.Title>
+                            </Card.Body>
+                           
+                        </Card>
+                        </a>
+                        
+                        <a style={{textDecoration:'none'}} onClick={enviarProcesos} >
+                        <Card variant="top" className='cardsencond2'>
+                            <Card.Img variant="top" className='cardImg2' src={img} />
+                            <div className="custom-divider"></div>
+                            <h1 class="bi bi-folder mt-3"></h1>
+                            <Card.Body>
+                                <Card.Title  className='cardTitleSecond2'>CARPETA DE PROCESOS MISIONALES</Card.Title>
                             </Card.Body>
                             <Card.Body>
-                                <Button style={{ height: '70px', marginTop: '70px' }} onClick={enviarIntranet}>Ingrese al modulo</Button>
+                               
                             </Card.Body>
                         </Card>
-                        <Card variant="top" style={{ width: '300px', justifyItems: 'center', display: 'block', textAlign: 'center', marginRight: "50px" }} >
-                            <Card.Img variant="top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyuBCQ595tXlMd0JqUjrylnv35ssxf8sxydtF5omu-cw&s" />
-                            <h1 className='bi bi-pc-display-horizontal' ></h1>
+                        </a>
+                       
+                       <a  style={{textDecoration:'none'}} onClick={enviarGestionGerenciales} >
+
+                       <Card variant="top" className='cardsencond3'>
+                       <Card.Img variant="top" className='cardImg3' src={img} />
+                       <div className="custom-divider"></div>
+                            <h1 class="bi bi-folder mt-3" ></h1>
                             <Card.Body>
-                                <Card.Title style={{ marginTop: '40px' }}>CARPETA DE PROCESOS MISIONALES</Card.Title>
+                                <Card.Title  className='cardTitleSecond3'>CARPETA PROCESOS GERENCIALES</Card.Title>
                             </Card.Body>
                             <Card.Body>
-                                <Button style={{ height: '70px', marginTop: '70px' }} onClick={enviarProcesos}>Ingrese al modulo</Button>
-                            </Card.Body>
-                        </Card>
-                        <Card variant="top" style={{ width: '300px', justifyItems: 'center', display: 'block', textAlign: 'center', marginRight: "50px" }} >
-                            <Card.Img variant="top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyuBCQ595tXlMd0JqUjrylnv35ssxf8sxydtF5omu-cw&s" />
-                            <h1 className='bi bi-pc-display-horizontal' ></h1>
-                            <Card.Body>
-                                <Card.Title style={{ marginTop: '40px' }}>CARPETA PROCESOS GERENCIALES</Card.Title>
-                            </Card.Body>
-                            <Card.Body>
-                                <Button style={{ height: '70px', marginTop: '70px' }} onClick={enviarGestionGerenciales}>Ingrese al modulo</Button>
+                                
                             </Card.Body>
                         </Card>
+                       </a>
+                        
 
                     </div>
                 </body>

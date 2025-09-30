@@ -3,6 +3,7 @@ import Card from 'react-bootstrap/Card';
 import Toast from 'react-bootstrap/Toast';
 import { styled, alpha } from '@mui/material/styles';
 import Button from '@mui/material/Button';
+import Buttons from 'react-bootstrap/Button';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
 import Divider from '@mui/material/Divider';
@@ -14,7 +15,7 @@ import FolderOpenIcon from '@mui/icons-material/FolderOpen';
 import Calidad from './Financiera/Listar'
 import { useNavigate } from 'react-router-dom';
 import Narvbar from '../../../Narvbar/Narvbar'
-
+import '../Homes.css'
 const StyledMenu = styled((props) => (
     <Menu
         elevation={0}
@@ -84,6 +85,9 @@ export default function listarDocumentos() {
     const enviarListarJuri = () => {
         navigate('/ListarJuridica');
     };
+    const enviarHomeSencond = () => {
+        navigate('/Home-secundario');
+    };
 
     
 
@@ -147,19 +151,31 @@ export default function listarDocumentos() {
       
         obtenerArchivosPDF();
       }, [archivosDb]);*/
+    //   <style>
+    //     .TitleApoyo{
+    //         display: 'flex', justifyContent: 'center' , marginTop:'30px',fontSize:'40px', fontFamily:'serif
+    //     }
+    //     </style>
     return (
         <>
+
+        
             <html lang="en">
                 <head>
                     <meta charset="UTF-8" />
                     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
                     <title>Financiera</title>
                 </head>
-                <body>
+                <body style={{background: 'linear-gradient(to bottom, #F5F086, #9A7503)'}}>
                 <Narvbar/>
-                    <h2 style={{ display: 'flex', justifyContent: 'center' }}>Listando las carpetas</h2>
-                  
-                    <Button
+                <div className='ButtonDirection'>
+                            <Buttons onClick={enviarHomeSencond} className='me-3 buttonNavigattor' size="small">Menu De Carpetas</Buttons>
+                          
+                            </div>
+                    <h2 className='titleFolders'>Listando las carpetas</h2>
+                  <div className='ButtonOption'>
+                    
+                  <Button style={{display:'flex', justifyContent:'space-between'}}
                         id="demo-customized-button"
                         aria-controls={open ? 'demo-customized-menu' : undefined}
                         aria-haspopup="true"
@@ -169,8 +185,12 @@ export default function listarDocumentos() {
                         onClick={handleClick}
                         endIcon={<KeyboardArrowDownIcon />}
                     >
-                        Elige la carpeta
+                       
+                        <i class="bi bi-folder-fill"></i> <p style={{marginTop:'19px'}} >Elige la carpeta</p> 
+                        
+                      
                     </Button>
+                    
                     <StyledMenu
                         id="demo-customized-menu"
                         MenuListProps={{
@@ -201,6 +221,8 @@ export default function listarDocumentos() {
                            Gestion Juridica
                         </MenuItem>
                     </StyledMenu>
+                  </div>
+                   
 
                 </body>
             </html>

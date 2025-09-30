@@ -1,0 +1,78 @@
+body{
+    background: linear-gradient(to bottom, #F5F086, #9A7503)
+}
+
+.modulo-form {
+    margin-top: 30px;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 300px; /* Ajusta el ancho máximo del formulario según sea necesario */
+    padding: 20px;
+    border: 1px solid #B88B04;
+    border-radius: 5px;
+    background-color: rgb(221, 218, 218);
+    border-radius: 9%;
+  }
+  
+  .modulo-form label {
+    font-weight: bold;
+    
+    
+  }
+  
+  .modulo-form .form-control {
+   
+    margin-bottom: 20px;
+  }
+  
+  .juan{
+    height: 30px !important; 
+    
+  }
+
+  .titleFolder{
+    text-align:center;
+     text-transform: uppercase;
+     padding-top: 30px;
+     font-weight: bolder;
+     font-size: 40px;
+     font-family:serif ;
+     color: white;
+     text-shadow: 2px 2px 1px  black;
+    }
+
+    .modulo-form button{
+       height: 40px;
+       width: 120px;
+       margin-top: 10px;
+    }
+
+    .ButtonDirection{
+        margin-left: 30px;
+        margin-top: 20px;
+        display: flex;
+    }
+
+    .buttonNavigattor{
+        background-color: #2E8C35;
+        font-size: 20px;
+        padding: 6px 15px; 
+        width: auto; 
+        height: auto; 
+        display: block; 
+        border-radius: 9%;
+        border: groove 1px  white;
+        margin-right: 30px;
+    }
+
+    .titleTable{
+    
+         text-transform: uppercase;
+         font-weight: bolder;
+         font-size: 40px;
+         font-family:serif ;
+         color: rgb(7, 7, 7);
+         text-shadow: 1px 2px 1px  rgb(167, 167, 167);
+        }

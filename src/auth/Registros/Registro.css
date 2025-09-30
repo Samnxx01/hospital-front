@@ -1,0 +1,41 @@
+.bodyregister{
+    height: auto;
+     min-height:100%; 
+     background-position:top;
+      margin:0;
+      padding:0;
+}
+.TextRegister{
+    font-weight: 600;
+    font-size: 30px;
+    font-family: serif;
+}
+.custom-divider {
+    height: 2px; /* Ajusta el grosor del "hr" */
+    background-color: #ccc; /* Ajusta el color del "hr" */
+    margin: 0; /* Elimina el margen */
+  }
+
+.ContainerRegister{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardRegister{
+    justify-content: center;
+    align-content: center;
+    padding-top: 120px;
+}
+
+.ButtonRegister{
+    width: 120px;
+    margin-top: 15px;
+}
+
+.formularioR{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

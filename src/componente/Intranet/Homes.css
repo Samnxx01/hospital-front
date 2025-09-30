@@ -1,0 +1,30 @@
+
+.titleFolders{
+    text-align:center;
+    margin-bottom:50px;
+    padding-top: 30px;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family:serif ;
+    color: white;
+    text-shadow: 2px 2px 1px  black;
+    text-transform: uppercase;
+}
+
+.ButtonOption{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.ButtonOption button{
+    height: 40px;
+    width: 290px;
+}
+
+.ButtonDirection{
+    margin-left: 30px;
+    margin-top: 20px;
+    display: flex;
+}

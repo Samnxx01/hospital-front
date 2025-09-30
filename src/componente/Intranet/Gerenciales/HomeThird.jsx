@@ -13,6 +13,9 @@ import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import FolderOpenIcon from '@mui/icons-material/FolderOpen';
 import { useNavigate } from 'react-router-dom';
 import Narvbar from '../../../Narvbar/Narvbar'
+import '../Homes.css'
+import Buttons from 'react-bootstrap/Button';
+
 
 
 const StyledMenu = styled((props) => (
@@ -78,6 +81,10 @@ export default function HomeThird() {
     const enviarListarMerca = () => {
         navigate('/Mercadeo');
     };
+    const enviarHomeSencond = () => {
+        navigate('/Home-secundario');
+    };
+    
     return (
         <>
             <html lang="en">
@@ -88,9 +95,13 @@ export default function HomeThird() {
                 </head>
                 <body>
                     <Narvbar />
-                    <h2 style={{ display: 'flex', justifyContent: 'center' }}>Listando las carpetas</h2>
-
-                    <Button
+                    <div className='ButtonDirection'>
+                    <Buttons onClick={enviarHomeSencond} className='me-3 buttonNavigattor' size="small">Menu De Carpetas</Buttons>
+                          
+                            </div>
+                    <h2 className='titleFolders'>Listando las carpetas</h2>
+                    <div className='ButtonOption'>
+                    <Button style={{display:'flex', justifyContent:'space-between'}}
                         id="demo-customized-button"
                         aria-controls={open ? 'demo-customized-menu' : undefined}
                         aria-haspopup="true"
@@ -100,7 +111,7 @@ export default function HomeThird() {
                         onClick={handleClick}
                         endIcon={<KeyboardArrowDownIcon />}
                     >
-                        Elige la carpeta
+                        <i class="bi bi-folder-fill"></i> <p style={{marginTop:'19px'}} >Elige la carpeta</p> 
                     </Button>
                     <StyledMenu
                         id="demo-customized-menu"
@@ -128,7 +139,7 @@ export default function HomeThird() {
                             Gestion Atencion al usuario
                         </MenuItem>
                     </StyledMenu>
-
+                    </div>
                 </body>
             </html>
         </>

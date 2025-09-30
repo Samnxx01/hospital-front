@@ -1,0 +1,109 @@
+body{
+    height: 100vh;
+   background-size:cover; 
+   margin:0;
+   padding:0;
+   background-position: center; /* Centra la imagen en el fondo */
+   background-repeat: no-repeat;
+  }
+
+.mainMenu{
+text-align:center;
+ margin-bottom:50px;
+ padding-top: 30px;
+ font-weight: bolder;
+ font-size: 40px;
+ font-family:serif ;
+ color: white;
+ text-shadow: 2px 2px 1px  black;
+}
+
+.contentCard{
+    justify-content: center;
+     text-align: center;
+      display: flex;
+       padding: 10px
+}
+
+.card1{
+    width: 275px; 
+    height: 280px; 
+justify-items: center;
+ display: block;
+  text-align: center;
+   margin-right:50px;
+   border-radius: 9%;
+   transition: transform 0.4s ease-in-out, border 0.3s ease-in-out;
+   cursor: pointer;
+   border: solid rgb(167, 156, 156) 1px;
+   box-shadow: 10px 10px 10px;
+}
+
+.cardImg{
+    place-items: center;
+    width: 270px;
+    height: 190px;
+}
+
+.cardImg2{
+    place-items: center;
+    width: 270px;
+    height: 190px;
+}
+
+.custom-divider {
+    height: 2px; /* Ajusta el grosor del "hr" */
+    background-color: #ccc; /* Ajusta el color del "hr" */
+    margin: 0; /* Elimina el margen */
+  }
+
+.card2{
+    width: 275px;
+    height: 280px; 
+    justify-items: center;
+     display: block;
+      text-align: center;
+       margin-right:50px;
+       border-radius: 9%;
+       transition: transform 0.4s ease-in-out, border 0.3s ease-in-out;
+       cursor: pointer;
+       border: solid rgb(167, 156, 156) 1px;
+       box-shadow: 10px 10px 10px;
+
+      
+}
+
+.cardTitle{
+   place-items: start;
+    font-size: 22px;
+    font-weight: bold;
+    font-family: serif;
+    margin-top: 20px;
+    
+   
+}
+
+.cardTitle2{
+
+    place-items: center;
+    font-size: 21px;
+    font-weight: bold;
+    font-family: serif;
+  
+}
+
+.card1:hover{
+    transform: scale(1.05);
+    border: 2px solid #B88B04;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.card2:hover{
+    transform: scale(1.05);
+    border: 2px solid #B88B04;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+
+}

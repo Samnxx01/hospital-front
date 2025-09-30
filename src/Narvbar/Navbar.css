@@ -1,0 +1,43 @@
+
+
+.mainNavbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F5C435;
+}
+
+.linknavbar{
+    display: flex;
+    place-items: center;
+    text-decoration: none;
+}
+
+.textNavbar{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: serif;
+
+}
+
+.LogoAndNamenavbar{
+    display: flex;
+    place-content: center;
+    justify-content: start;
+    
+}
+
+.imgNavbar{
+    width: 80px;
+}
+
+.buttonNabvar{
+    background-color: #2E8C35;
+    font-size: 20px;
+    padding: 6px 15px; 
+    width: auto; 
+    height: auto; 
+    display: block; 
+    border-radius: 9%;
+    border: groove 1px  white;
+    margin-right: 30px;
+}

@@ -7,7 +7,8 @@ import NavDropdown from 'react-bootstrap/NavDropdown';
 import { NavLink } from 'react-router-dom';
 import userContext from '../auth/hooks/UseContext';
 import { useNavigate } from 'react-router-dom';
-
+import './Navbar.css';
+import logo from './../../public/img/LogoSinFondo.jpg'
 
 
 
@@ -15,30 +16,32 @@ import { useNavigate } from 'react-router-dom';
 function Narvbar() {
   const {cerrarSesion} = useContext(userContext)
    const navigate = useNavigate();
-
+    
       const enviarMenu = () => {
       navigate('/');
     };
 
   return (
     <>
-    <Navbar  expand="lg-expand" className="bg-body-tertiary">
-      <Container>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></link>
+    <Navbar  expand="lg-expand" className=" mainNavbar">
+    
+        <div className='LogoAndNamenavbar'>
+          
+          <a className='linknavbar' href="/">
+          <img className='imgNavbar' src={logo} alt="hola muy buenas" />
+          <i class="bi bi-arrow-left " style={{color:'black', fontSize:'20px', marginRight:'10px'}}></i>
+          <Navbar.Brand className='textNavbar' >INTRANET-HOSPITAL</Navbar.Brand>
+          </a>
+    
+        </div>
         
-        <Navbar.Brand href="/Home" >INTRANET-HOSPITAL</Navbar.Brand>
         
-            <Button           style={{
-            fontSize: '20px',
-            padding: '10px 20px', // Añadimos padding para aumentar el área de clic
-            width: 'auto', // Aseguramos que el botón tenga ancho automático
-            height: 'auto', // Aseguramos que el botón tenga alto automático
-            display: 'block', // Aseguramos que el botón sea un bloque
-            
-          }} onClick={() =>{
+            <Button   className='buttonNabvar'  onClick={() =>{
               enviarMenu()
               cerrarSesion()
             }}>Cerrar sesion</Button>
-      </Container>
+     
     </Navbar>
     </>
   )

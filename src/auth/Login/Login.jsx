@@ -7,7 +7,11 @@ import Col from 'react-bootstrap/Col';
 import { Link, useNavigate } from 'react-router-dom'
 import './Login.css';
 import userContext from '../hooks/UseContext';
-import img from '../../../public/img/hospital.jpg'
+import logo from '../../../public/img/LogoSinFondo.jpg'
+import img from '../../../public/img/FondoMalvinas.jpg'
+import Swal from 'sweetalert2'
+
+
 export default function Login() {
 
   const { addUser } = useContext(userContext)
@@ -51,11 +55,25 @@ export default function Login() {
         const data = await response.json();
         addUser(data)
         localStorage.setItem('user', JSON.stringify(data));
-        alert('¡Inicio de sesion exitoso');
-        navigate('/Home'); // Redirigir a la página de inicio de sesión
+        Swal.fire({
+          position: "top",
+          width: 400,
+          heigth: 200,
+          icon: "success",
+          title: "Se inicio sesion",
+          showConfirmButton: false,
+          timer: 1500
+        });
+        navigate('/'); // Redirigir a la página de inicio de sesión
       } else {
         console.error('datos incorrectos');
-        alert('Correo incorrecto o contraseña invalida');
+        
+        Swal.fire({
+          title: 'Incorrecto',
+          text: 'Usuario o Contraseña incorrecto',
+          icon: 'error',
+          confirmButtonText: 'ok'
+        })
       }
     } catch (error) {
       console.error('Error en la solicitud:', error);
@@ -72,16 +90,23 @@ export default function Login() {
           <title>Login</title>
         </head>
         
-        <body style={{backgroundColor: 'green', backgroundImage:`url(${img})`, height: "100vh", minHeight:'100%' ,backgroundSize:'cover', margin:'0', padding:'0' }}>
-          
-        <h1 style={{ textAlign: 'center', fontSize:'100px', color:'red' }}>HOSPITAL LAS MALVINAS</h1>
-         <h2 style={{ textAlign: 'center', fontSize:'100px', color:'red' }}>INTRANET</h2>
-          <Container className="d-flex justify-content-center align-items-center" style={{ justifyContent: 'center' }}> {/* Utiliza clases de Bootstrap para centrar vertical y horizontalmente */}
+        <body style={{  backgroundImage:`url(${img}`}}>
+          <div className='cardTitleIntranet'>
+            <img src={logo}  alt="" />
+            <div className='TitleIntranet'>
+            <h1 >HOSPITAL LAS MALVINAS</h1>
+            <h2 >INTRANET</h2>
+            </div>
+            <img src={logo}  alt="" />
+          </div>
+       
+          <Container className="d-flex justify-content-center align-items-center" > {/* Utiliza clases de Bootstrap para centrar vertical y horizontalmente */}
             <Row style={{display:'flex', justifyContent:'center'}} >
-                <Form  className="login-form" style={{ borderRadius:'10px',width: '250px',  display: 'block',  textAlign: 'center', marginTop: '100px' }}> {/* Agrega una clase para aplicar estilos personalizados */}
-                  <Form.Text className="text"  >Ingrese su credenciales</Form.Text>
-                  <Form.Group className="mb-3" >
-                    <Form.Label>Usuario</Form.Label>
+                <Form  className="login-form" > {/* Agrega una clase para aplicar estilos personalizados */}
+                  <Form.Text className="text"  style={{fontSize:'18px', fontWeight:'bolder'}} >Ingrese su credenciales</Form.Text>
+                 <hr />
+                  <Form.Group >
+                    <Form.Label className='mt-2 ' >Usuario</Form.Label>
                     <Form.Control
                       type="text"
                       id="nickname"
@@ -95,7 +120,7 @@ export default function Login() {
                   </Form.Group>
 
 
-                  <Form.Group className="mb-3">
+                  <Form.Group className="mb-3 mt-3">
                     <Form.Label>Contraseña</Form.Label>
                     <Form.Control
                       type="password"
@@ -108,16 +133,14 @@ export default function Login() {
                       placeholder="Contraseña"
                     />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="formBasicCheckbox">
-                    <Form.Check type="checkbox" label="Recordar" />
-                  </Form.Group>
-                  <Form.Group className="mb-3" controlId="formBasicCheckbox">
-                    <Link to="/Registro" variant="info">Registrarse</Link>{' '}
-                  </Form.Group>
+              
 
-                  <Button variant="primary" type="submit" onClick={handleSubmit}>
+                  <Button className='ButtonLogin'  style={{ fontSize:'15px'}} type="submit" onClick={handleSubmit}>
                     Ingresar
                   </Button>
+
+                  <Form.Group className="mb-4 SectionLinkRegister"  controlId="formBasicCheckbox">
+                  </Form.Group>
                 </Form>
             </Row>
           </Container>
